@@ -1,0 +1,4 @@
+build/
+dist/
+alarm_log.txt
+nbproject/private/

@@ -1,0 +1,24 @@
+[2026-12-11 02:40:59] Control room server running on port 4321
+[2026-12-11 02:49:02] address = Symphony way 123
+[2026-12-11 02:52:51] Alarm at Symphony way 123 ignored, another alarm is active
+[2026-12-11 02:59:11] Alarm at Symphony way 123 ignored, another alarm is active
+[2026-12-11 02:59:20] Alarm at Symphony way 123 ignored, another alarm is active
+[2026-12-11 03:00:15] Control room server running on port 4321
+[2026-12-11 03:00:30] address = Symphony way 123
+[2026-12-11 03:00:33] Guard dispatched to Symphony way 123
+[2026-12-11 03:00:47] Guard on his way
+[2026-12-11 03:00:49] Guard arrived
+[2026-12-11 03:00:52] Send backup
+[2026-12-11 03:00:56] House is save
+[2026-12-11 03:01:16] address = Symphony way 123
+[2026-12-11 03:01:18] Guard dispatched to Symphony way 123
+[2026-12-11 03:01:24] Guard on his way
+[2026-12-11 03:01:24] Guard arrived
+[2026-12-11 03:01:37] Alarm at Symphony way 123 ignored, another alarm is active
+[2026-12-11 03:01:41] House is save
+[2026-12-11 03:04:59] Control room server running on port 4321
+[2026-12-11 03:05:52] address = Symphony way 123
+[2026-12-11 03:06:14] Guard dispatched to Symphony way 123
+[2026-12-11 03:06:32] Guard on his way
+[2026-12-11 03:06:33] Guard arrived
+[2026-12-11 03:06:37] House is save
